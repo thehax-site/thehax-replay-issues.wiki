@@ -5,7 +5,7 @@ The REST API allows you to add new replays. Authentication to the API is achieve
 * The Tenant Key is assigned directly to the user and remains constant, unable to be modified.
 * This key serves as a unique identifier for the user account.
 2. API Key
-* The API Key can be generated through the following process: [[here]](http://localhost:8011/apiKeys)
+* The API Key can be generated through the following process: [[here]](https://replay.thehax.pl/apiKeys)
 * It is primarily used for the purpose of signing and grouping replays.
 * The name provided during the creation of this key will be associated with each replay submitted using it.
 
@@ -33,7 +33,7 @@ http.onload = () => {
 	}
 }
 
-http.open('POST', '{{ getEnv('APP_URL') }}/api/upload', true);
+http.open('POST', 'https://replay.thehax.pl/api/upload', true);
 
 http.setRequestHeader('API-Key', 'ukt_b07ecf9091b3a3b284db7a41d8c7607b'); // Enter API Key
 http.setRequestHeader('API-Tenant', 'ut_f98710e53b403efeea7390c791a6b637'); // Enter Tenant Key
@@ -55,7 +55,7 @@ formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString());
 formData.append('replay[private]', false); // required (boolean)
 formData.append('replay[fileContent]', room.stopRecording()); // required (Uint8Array[])
 
-fetch("{{ getEnv('APP_URL') }}/api/upload", {
+fetch("https://replay.thehax.pl/api/upload", {
   "headers": {
     "API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b", // Enter API Key
     "API-Tenant": "ut_f98710e53b403efeea7390c791a6b637" // Enter Tenant Key
@@ -110,7 +110,7 @@ function getFileContent(url) {
 	});
 }
 
-getFileContent('{{ getEnv('APP_URL') }}/{{ defaultReplayUrl }}/download').then((fileContent) => {
+getFileContent('https://replay.thehax.pl/5c6183fb-933b-4ae0-b53c-324626e0ca39/download').then((fileContent) => {
 	const formData = new FormData();
 
 	formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // optional (?string)
@@ -127,7 +127,7 @@ getFileContent('{{ getEnv('APP_URL') }}/{{ defaultReplayUrl }}/download').then((
 {
 	"success": true,
 	"code": 201,
-	"url": "{{ getEnv('APP_URL') }}/{{ defaultReplayUrl }}"
+	"url": "https://replay.thehax.pl/5c6183fb-933b-4ae0-b53c-324626e0ca39"
 }
 ```
 

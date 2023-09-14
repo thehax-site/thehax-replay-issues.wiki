@@ -183,4 +183,5 @@ They add to the URL of the replay:
 2. `start={?boolean}` by specifying start to false by default the replay will be stopped. The default is true.
 
 Example: https://replay.thehax.pl/d39a7b92b7c11d293736684bd6734c1f?t=1452&start=false
+
 The replay in this case will start at 24 minutes and 12 seconds and is stopped.

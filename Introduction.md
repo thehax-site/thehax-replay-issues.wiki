@@ -36,9 +36,9 @@ http.setRequestHeader('API-Tenant', 'ut_f98710e53b403efeea7390c791a6b637'); // E
 
 const formData = new FormData();
 
-formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // optional (?string)
-formData.append('replay[private]', false); // required (boolean)
-formData.append('replay[fileContent]', room.stopRecording()); // required (Uint8Array[])
+formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
+formData.append('replay[private]', false); // boolean (required)
+formData.append('replay[fileContent]', room.stopRecording()); // Uint8Array[] (required)
 
 http.send(formData);
 ```
@@ -47,17 +47,17 @@ http.send(formData);
 ```javascript
 const formData = new FormData();
 
-formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // optional (?string)
-formData.append('replay[private]', false); // required (boolean)
-formData.append('replay[fileContent]', room.stopRecording()); // required (Uint8Array[])
+formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
+formData.append('replay[private]', false); // boolean (required)
+formData.append('replay[fileContent]', room.stopRecording()); // Uint8Array[] (required)
 
 fetch("https://replay.thehax.pl/api/upload", {
-  "headers": {
-    "API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b", // Enter API Key
-    "API-Tenant": "ut_f98710e53b403efeea7390c791a6b637" // Enter Tenant Key
-  },
-  "method": "POST",
-  "body": formData
+	"headers": {
+		"API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b", // Enter API Key
+		"API-Tenant": "ut_f98710e53b403efeea7390c791a6b637" // Enter Tenant Key
+	},
+	"method": "POST",
+	"body": formData
 });
 ```
 
@@ -109,9 +109,9 @@ function getFileContent(url) {
 getFileContent('https://replay.thehax.pl/5c6183fb-933b-4ae0-b53c-324626e0ca39/download').then((fileContent) => {
 	const formData = new FormData();
 
-	formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // optional (?string)
-	formData.append('replay[private]', false); // required (boolean)
-	formData.append('replay[fileContent]', new Uint8Array(fileContent)); // required (Uint8Array[])
+	formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
+	formData.append('replay[private]', false); // boolean (required)
+	formData.append('replay[fileContent]', new Uint8Array(fileContent)); // Uint8Array[] (required)
 
 	// ... rest of code ...
 });

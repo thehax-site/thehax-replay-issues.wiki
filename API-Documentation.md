@@ -61,7 +61,7 @@ fetch("https://replay.thehax.pl/api/upload", {
 });
 ```
 
-### Example of upload replay from existing file:
+### Example of uploading a replay from an existing file:
 
 You need to set the response type to arraybuffer. This is necessary to correctly send the replay to the server.
 

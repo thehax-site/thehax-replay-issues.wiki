@@ -1,11 +1,11 @@
 # Introduction
 
 The REST API allows you to add new replays. Authentication to the API is achieved through the use of two distinct keys:
-1. Tenant Key
-* The Tenant Key is assigned directly to the user and remains constant, unable to be modified.
+1. Tenant key
+* The tenant key is assigned directly to the user and remains constant, unable to be modified.
 * This key serves as a unique identifier for the user account.
-2. API Key
-* The API Key can be generated through the following process: [[here]](https://replay.thehax.pl/apiKeys)
+2. API key
+* The API key can be generated through the following process: [[here]](https://replay.thehax.pl/apiKeys)
 * It is primarily used for the purpose of signing and grouping replays.
 * The name provided during the creation of this key will be associated with each replay submitted using it.
 
@@ -31,8 +31,8 @@ http.onload = () => {
 
 http.open('POST', 'https://replay.thehax.pl/api/upload', true);
 
-http.setRequestHeader('API-Key', 'ukt_b07ecf9091b3a3b284db7a41d8c7607b'); // Enter API Key
-http.setRequestHeader('API-Tenant', 'ut_f98710e53b403efeea7390c791a6b637'); // Enter Tenant Key
+http.setRequestHeader('API-Key', 'ukt_b07ecf9091b3a3b284db7a41d8c7607b'); // Enter API key
+http.setRequestHeader('API-Tenant', 'ut_f98710e53b403efeea7390c791a6b637'); // Enter tenant key
 
 const formData = new FormData();
 
@@ -53,8 +53,8 @@ formData.append('replay[fileContent]', room.stopRecording()); // Uint8Array[] (r
 
 fetch("https://replay.thehax.pl/api/upload", {
 	"headers": {
-		"API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b", // Enter API Key
-		"API-Tenant": "ut_f98710e53b403efeea7390c791a6b637" // Enter Tenant Key
+		"API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b", // Enter API key
+		"API-Tenant": "ut_f98710e53b403efeea7390c791a6b637" // Enter tenant key
 	},
 	"method": "POST",
 	"body": formData

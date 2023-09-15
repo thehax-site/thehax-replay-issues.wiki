@@ -17,7 +17,7 @@ The REST API allows you to add new replays. Authentication to the API is achieve
 2. One active API allows 100 replays to be uploaded in 24 hours. This means that if we send one replay every 15 minutes, we can record the room all the time.
 3. Replays sent via API will not be displayed in the "Last replays" tab and in the user's replays. They will have a special link that is visible when editing the keys.
 
-**Warning!** If you do not enter the API-Key in the header you will be treated as a "guest". The limit of replays entered per day will be much smaller.
+**Warning!** If you do not enter the API-Key in the header you will be treated as a "guest". The limit of replays entered per day will be much lower.
 
 ### Example of sending a replay from HaxBall Headless using XMLHttpRequest:
 ```javascript

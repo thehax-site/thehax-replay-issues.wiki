@@ -31,8 +31,8 @@ http.onload = () => {
 
 http.open('POST', 'https://replay.thehax.pl/api/upload', true);
 
-http.setRequestHeader('API-Key', 'ukt_b07ecf9091b3a3b284db7a41d8c7607b'); // Enter API key
 http.setRequestHeader('API-Tenant', 'ut_f98710e53b403efeea7390c791a6b637'); // Enter tenant key
+http.setRequestHeader('API-Key', 'ukt_b07ecf9091b3a3b284db7a41d8c7607b'); // Enter API key
 
 const formData = new FormData();
 
@@ -53,8 +53,8 @@ formData.append('replay[fileContent]', room.stopRecording()); // Uint8Array[] (r
 
 fetch("https://replay.thehax.pl/api/upload", {
 	"headers": {
-		"API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b", // Enter API key
-		"API-Tenant": "ut_f98710e53b403efeea7390c791a6b637" // Enter tenant key
+		"API-Tenant": "ut_f98710e53b403efeea7390c791a6b637", // Enter tenant key
+		"API-Key": "ukt_b07ecf9091b3a3b284db7a41d8c7607b" // Enter API key
 	},
 	"method": "POST",
 	"body": formData

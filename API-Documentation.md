@@ -112,7 +112,7 @@ function getFileContent(url) {
 	});
 }
 
-getFileContent('https://replay.thehax.pl/5c6183fb-933b-4ae0-b53c-324626e0ca39/download').then((fileContent) => {
+getFileContent('https://replay.thehax.pl/f589b869-7629-4a13-881a-3f72896a49d0/download').then((fileContent) => {
 	const formData = new FormData();
 
 	formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
@@ -129,7 +129,7 @@ getFileContent('https://replay.thehax.pl/5c6183fb-933b-4ae0-b53c-324626e0ca39/do
 {
 	"success": true,
 	"code": 201,
-	"url": "https://replay.thehax.pl/5c6183fb-933b-4ae0-b53c-324626e0ca39"
+	"url": "https://replay.thehax.pl/f589b869-7629-4a13-881a-3f72896a49d0"
 }
 ```
 

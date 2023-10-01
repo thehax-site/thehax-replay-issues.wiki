@@ -164,7 +164,6 @@ This error occurs if the keys do not exist or are misspelled.
 Responses with the number 422 (Unprocessable entity), we get a list of errors in the "errors" path. Here are the possible cases:
 * You have exceeded the file size.
 * You have exceeded the 24-hour limit of replays added through API.
-* You sent an empty replay.
 * You have uploaded an invalid file.
 
 ... and others not described above.

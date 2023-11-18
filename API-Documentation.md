@@ -37,7 +37,7 @@ http.setRequestHeader('API-Key', 'ukt_b07ecf9091b3a3b284db7a41d8c7607b'); // Ent
 const formData = new FormData();
 
 formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
-formData.append('replay[private]', false); // ?boolean (optional, default: false)
+formData.append('replay[private]', 'false'); // ?string (optional, options: null | 'true' | 'false', default: 'false')
 formData.append('replay[fileContent]', room.stopRecording()); // Uint8Array[] (required)
 
 http.send(formData);
@@ -48,7 +48,7 @@ http.send(formData);
 const formData = new FormData();
 
 formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
-formData.append('replay[private]', false); // ?boolean (optional, default: false)
+formData.append('replay[private]', 'false'); // ?string (optional, options: null | 'true' | 'false', default: 'false')
 formData.append('replay[fileContent]', room.stopRecording()); // Uint8Array[] (required)
 
 fetch("https://replay.thehax.pl/api/upload", {
@@ -116,7 +116,7 @@ getFileContent('https://replay.thehax.pl/f589b869-7629-4a13-881a-3f72896a49d0/do
 	const formData = new FormData();
 
 	formData.append('replay[name]', 'My new replay! ' + (new Date()).toISOString()); // ?string (optional)
-	formData.append('replay[private]', false); // ?boolean (optional, default: false)
+	formData.append('replay[private]', 'false'); // ?string (optional, options: null | 'true' | 'false', default: 'false')
 	formData.append('replay[fileContent]', new Uint8Array(fileContent)); // Uint8Array[] (required)
 
 	// ... rest of code ...
